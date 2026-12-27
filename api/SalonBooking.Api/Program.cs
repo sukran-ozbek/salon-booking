@@ -21,6 +21,8 @@ using SalonBooking.Api.Jobs;
 using SalonBooking.Api.Notifications;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Configuration.UseDatabaseUrlFromEnvironment();
 var config = builder.Configuration;
 var isTesting = builder.Environment.IsEnvironment("Testing");
 
