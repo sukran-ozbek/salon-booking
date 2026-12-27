@@ -4,7 +4,7 @@ A full stack booking system for hair and beauty salons. Customers book online in
 
 The demo salon, **Lumen Hair & Beauty**, and every name in it are fictional.
 
-> **Live demo:** _add your Vercel link here_ · **API docs:** _add your API link here_/swagger
+> **Live demo:** https://lumen-salon-booking.vercel.app · **API docs:** https://lumen-salon-booking.vercel.app/swagger
 >
 > **Demo logins** (password `demo1234`): owner `owner@lumen.example` · stylist `maya@lumen.example`
 >
